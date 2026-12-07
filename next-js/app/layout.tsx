@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     default: "andrewwestling.com",
   },
   description:
-    "Andrew M Westling is a design engineer in New York City building web products, design systems, frontend platforms, and a software factory for agent-assisted product development.",
+    "Andrew M Westling is a design engineer in New York City building web products, design systems, frontend platforms, and the tools that take them from idea to production.",
   icons: {
     icon: "/assets/favicon/favicon-32x32.png",
     shortcut: "/assets/favicon/favicon.ico",

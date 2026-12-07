@@ -6,8 +6,8 @@ export function ProjectsList() {
     <>
       <ul className="list-revert ps-6 sm:ps-10 space-y-2">
         <li>
-          🏭 Factory, the software factory I use to turn ideas into finished
-          software changes
+          🏭 Factory, the software-production workflow I use to turn ideas into
+          finished software changes
           <ul className="list-revert ps-6 mt-1">
             <li className="whitespace-nowrap">
               <ExternalLink href="https://mcwestling.com/products/factory">
