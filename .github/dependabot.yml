@@ -1,4 +1,6 @@
 version: 2
+# Groups default to `applies-to: version-updates`, so each directory also has a
+# `security-updates` group. Otherwise every security fix opens its own PR.
 updates:
   - package-ecosystem: npm
     directory: /next-js
@@ -6,6 +8,10 @@ updates:
       interval: monthly
     groups:
       npm-dependencies:
+        patterns:
+          - "*"
+      security-updates:
+        applies-to: security-updates
         patterns:
           - "*"
     ignore:
@@ -20,6 +26,10 @@ updates:
       npm-dependencies:
         patterns:
           - "*"
+      security-updates:
+        applies-to: security-updates
+        patterns:
+          - "*"
     ignore:
       - dependency-name: "*"
         update-types:
@@ -32,6 +42,10 @@ updates:
       npm-dependencies:
         patterns:
           - "*"
+      security-updates:
+        applies-to: security-updates
+        patterns:
+          - "*"
     ignore:
       - dependency-name: "*"
         update-types:
@@ -42,6 +56,10 @@ updates:
       interval: monthly
     groups:
       npm-dependencies:
+        patterns:
+          - "*"
+      security-updates:
+        applies-to: security-updates
         patterns:
           - "*"
     ignore:

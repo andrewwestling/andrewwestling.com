@@ -11,8 +11,11 @@
     "serve": "resumed serve resume.json"
   },
   "dependencies": {
-    "resumed": "^3.0.0",
     "jsonresume-theme-andrewwestling": "file:./jsonresume-theme-andrewwestling",
-    "puppeteer": "^22.8.2"
+    "puppeteer": "^25.19.0",
+    "resumed": "^3.0.0"
+  },
+  "overrides": {
+    "ws": "^8.23.0"
   }
 }
