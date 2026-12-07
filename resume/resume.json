@@ -7,7 +7,7 @@
     "email": "hi@andrewwestling.com",
     "phone": "",
     "url": "https://andrewwestling.com",
-    "summary": "Design engineer with a background in architecture who builds web products, design systems, and frontend platforms. Currently working through McWestling, my family software workshop, where I build small products and the software factory that takes them from idea through production. I work primarily with TypeScript, React, Next.js, Tailwind, and AI-assisted development workflows.",
+    "summary": "Design engineer with a background in architecture who builds web products, design systems, and frontend platforms. Currently working through McWestling, my family software workshop, where I build small products and tools for taking them from idea to production. I work primarily with TypeScript, React, Next.js, Tailwind, and AI-assisted development workflows.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -43,7 +43,7 @@
       "startDate": "2025-12-20",
       "summary": "My family software workshop and holding company. I do a bit of everything, from paperwork and accounting to deciding what to build and writing the software.",
       "highlights": [
-        "**Factory**: built a [software factory](https://mcwestling.com/products/factory) that moves work from idea and refinement through implementation, automated checks, pull-request review, and closeout. Coding agents do the building and a human makes the decisions. Built for McWestling's own product work and in use there; the [source](https://github.com/mcwestling/factory) is public.",
+        "**Factory**: built a [software-production workflow](https://mcwestling.com/products/factory) used in the workshop to move work from idea and refinement through implementation, automated checks, pull-request review, and closeout. Coding agents do the building and a human makes the decisions. The [source](https://github.com/mcwestling/factory) is public.",
         "**Piumosso**: designed and built [Piumosso](https://piumosso.app), membership software for orchestras, from idea through production. Live with one orchestra of 100+ members."
       ]
     },
