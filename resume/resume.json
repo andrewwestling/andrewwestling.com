@@ -7,7 +7,7 @@
     "email": "hi@andrewwestling.com",
     "phone": "",
     "url": "https://andrewwestling.com",
-    "summary": "Design engineer with a decade of experience working where product design and software engineering meet. I build resilient interfaces, design systems, and frontend platforms that help teams ship high-quality products. I bring a background in architecture and work primarily with TypeScript, React, Next.js, Tailwind, and AI-assisted development workflows.",
+    "summary": "Design engineer with a background in architecture who builds web products, design systems, and frontend platforms. Currently working through McWestling, my family software workshop, where I build small products and the software factory that takes them from idea through production. I work primarily with TypeScript, React, Next.js, Tailwind, and AI-assisted development workflows.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -25,6 +25,11 @@
         "network": "GitHub",
         "username": "andrewwestling",
         "url": "https://github.com/andrewwestling"
+      },
+      {
+        "network": "GitHub",
+        "username": "mcwestling",
+        "url": "https://github.com/mcwestling"
       }
     ]
   },
@@ -36,8 +41,11 @@
       "position": "Member of Technical Staff",
       "url": "https://mcwestling.com",
       "startDate": "2025-12-20",
-      "summary": "My family software workshop and holding company. I do everything, from paperwork and accounting, to deciding what to build and writing the software.",
-      "highlights": []
+      "summary": "My family software workshop and holding company. I do a bit of everything, from paperwork and accounting to deciding what to build and writing the software.",
+      "highlights": [
+        "**Factory**: built a [software factory](https://mcwestling.com/products/factory) that moves work from idea and refinement through implementation, automated checks, pull-request review, and closeout. Coding agents do the building and a human makes the decisions. Built for McWestling's own product work and in use there; the [source](https://github.com/mcwestling/factory) is public.",
+        "**Piumosso**: designed and built [Piumosso](https://piumosso.app), membership software for orchestras, from idea through production. Live with one orchestra of 100+ members."
+      ]
     },
     {
       "name": "Alloy",
@@ -49,10 +57,11 @@
       "endDate": "2026-10-02",
       "summary": "Design engineering at an identity and fraud prevention platform for financial institutions.",
       "highlights": [
-        "**Platform migration**: led the early stages of an architectural migration of Alloy's frontend application, with rollout planned across ~50 product engineers.",
+        "**Platform migration**: led the early stages of an architectural migration of Alloy's frontend application, with rollout planned across ~50 product engineers. Product teams shipped a major product area on the new architecture under a tight turnaround.",
         "**Filter interfaces**: built filter interfaces for Alloy's risk management platform, improving analyst workflows for complex, multidimensional data.",
         "**Design system tooling**: built an internal component-usage reporting tool to analyze React adoption across the codebase and inform design system decisions.",
-        "**Design system mentorship**: served as a technical resource for product engineers working with the design system and translating design intent into implementation."
+        "**Design system mentorship**: served as a technical resource for product engineers working with the design system and translating design intent into implementation.",
+        "**Cloud agents**: one of the first at Alloy to work with cloud coding agents. Used them for prototypes and taught the workflow to colleagues."
       ]
     },
     {
@@ -164,57 +173,50 @@
   ],
   "skills": [
     {
-      "name": "AI Tooling",
+      "name": "AI-assisted development",
       "keywords": [
         "Claude\u00A0Code",
         "Codex",
+        "Cursor",
         "Orca",
         "Conductor",
-        "Cursor",
-        "Agentic\u00A0Workflows"
+        "agent-assisted\u00A0workflows"
       ]
     },
     {
-      "name": "General",
+      "name": "Engineering",
       "keywords": [
         "TypeScript",
-        "Railway",
-        "Cloudflare",
-        "Vercel",
-        "PostHog",
-        "AWS",
-        "GitHub",
-        "Docker",
-        "Linear",
-        "Visual\u00A0Studio\u00A0Code"
-      ]
-    },
-    {
-      "name": "Front End",
-      "level": "",
-      "keywords": [
         "React",
-        "JSX/TSX",
         "Next.js",
+        "Node.js",
         "Vite",
         "GraphQL",
         "Prisma",
         "Jest/Vitest",
-        "Node.js"
+        "AWS",
+        "Cloudflare",
+        "Vercel",
+        "Railway",
+        "Docker",
+        "GitHub",
+        "Linear",
+        "PostHog"
       ]
     },
     {
       "name": "UI",
-      "level": "",
       "keywords": [
+        "Design\u00A0systems",
+        "component\u00A0libraries",
         "Storybook",
+        "Ladle",
+        "Tailwind",
+        "Radix",
+        "shadcn/ui",
         "styled-components",
         "Emotion",
         "SCSS",
-        "Tailwind",
-        "Ladle",
-        "Radix",
-        "shadcn/ui",
         "MDX",
         "HTML/CSS"
       ]
@@ -223,6 +225,6 @@
   "meta": {
     "canonical": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/resume.json",
     "version": "v1.1.0",
-    "lastModified": "2026-11-13"
+    "lastModified": "2026-12-07"
   }
 }

@@ -17,11 +17,13 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://andrewwestling.com"),
   title: {
     template: "%s | andrewwestling.com",
     default: "andrewwestling.com",
   },
-  description: "Andrew M Westling is a software engineer in New York City.",
+  description:
+    "Andrew M Westling is a design engineer in New York City building web products, design systems, frontend platforms, and a software factory for agent-assisted product development.",
   icons: {
     icon: "/assets/favicon/favicon-32x32.png",
     shortcut: "/assets/favicon/favicon.ico",
@@ -33,7 +35,13 @@ export const metadata: Metadata = {
     follow: true,
   },
   alternates: {
-    canonical: "https://andrewwestling.com",
+    // Relative to metadataBase + the current route, so each page is its own canonical
+    canonical: "./",
+  },
+  openGraph: {
+    siteName: "andrewwestling.com",
+    type: "website",
+    url: "./",
   },
 };
 
