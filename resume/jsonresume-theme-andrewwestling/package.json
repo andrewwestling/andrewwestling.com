@@ -40,5 +40,8 @@
     "browser-sync": "^3.0.4",
     "concurrently": "^9.2.4",
     "html-validate": "^7.1.1"
+  },
+  "overrides": {
+    "ws": "^8.23.0"
   }
 }
